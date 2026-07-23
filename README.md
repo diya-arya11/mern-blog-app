@@ -24,5 +24,6 @@ A full-stack blog website built with the MERN stack that allows users to create,
 
 1. **Clone the repository**:
    ```bash
-   git clone [https://github.com/diya-arya11/mern-blog-app.git](https://github.com/diya-arya11/mern-blog-app.git)
+   git clone https://github.com/diya-arya11/mern-blog-app.git
    cd mern-blog-app
+   ```
